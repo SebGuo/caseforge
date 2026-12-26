@@ -1,0 +1,27 @@
+# CaseForge
+
+**不公开原始资料，如何展示项目？**
+
+[English](README.md) · [案例](EXAMPLES.md) · [评测](tests/USAGE.md)
+
+> 团队选择统一下载页，缺少转化数据，怎么写案例？
+
+Explain the maintenance trade-off and the choice, leaving conversion unmeasured.
+
+## 选择一个任务
+
+| 技能 | 示例问题 |
+|---|---|
+| [caseforge](skills/caseforge/SKILL.md) | 团队选择统一下载页，缺少转化数据，怎么写案例？ |
+| [dashboard-foundry](skills/dashboard-foundry/SKILL.md) | 两个区域转化分别为 1/2 和 9/98，总转化卡片是多少？ |
+| [thesis-to-portfolio](skills/thesis-to-portfolio/SKILL.md) | 小组论文三个情景，个人后续六项压力测试，怎么公开介绍？ |
+
+## 单独安装
+
+```sh
+npx skills add SebGuo/caseforge --skill caseforge
+```
+
+按上表替换技能名。也可将目标目录复制到项目的 `.agents/skills/`，在新会话中用脱敏数据测试。运行 `python3 tests/check.py` 检查文件，实际回答需单独评测。
+
+[Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)

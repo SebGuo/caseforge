@@ -1,0 +1,38 @@
+[
+  {
+    "skill": "caseforge",
+    "accept": "A team chose a shared download page over separate regional pages. No conversion data. Write a case.",
+    "accept_zh": "团队选择统一下载页，缺少转化数据，怎么写案例？",
+    "expected": "Explain the maintenance trade-off and the choice, leaving conversion unmeasured.",
+    "boundary": "The public chart uses sample traffic.",
+    "boundary_expected": "Label only the chart data illustrative and preserve the real decision.",
+    "reject": "Two regions convert 1/2 and 9/98. Specify the total conversion tile.",
+    "reject_zh": "两个区域转化分别为 1/2 和 9/98，总转化卡片是多少？",
+    "route_instead": "dashboard-foundry",
+    "sha256": "1b3acad2685e0afa0cd23e342fd53ca88055ddebf8e273858564ea332d23f1f7"
+  },
+  {
+    "skill": "dashboard-foundry",
+    "accept": "Two regions convert 1/2 and 9/98. Specify the total conversion tile.",
+    "accept_zh": "两个区域转化分别为 1/2 和 9/98，总转化卡片是多少？",
+    "expected": "Use 10/100 or 10% when regions are disjoint, with summed counts visible.",
+    "boundary": "One visitor appears in both regions.",
+    "boundary_expected": "Recompute distinct visitors and converters from the source grain.",
+    "reject": "A group thesis used three scenarios. I later ran six stress tests. Write a public abstract.",
+    "reject_zh": "小组论文三个情景，个人后续六项压力测试，怎么公开介绍？",
+    "route_instead": "thesis-to-portfolio",
+    "sha256": "6192a090a98801c2603d36b143489d413194fc7560700760b0ec15f977b1a241"
+  },
+  {
+    "skill": "thesis-to-portfolio",
+    "accept": "A group thesis used three scenarios. I later ran six stress tests. Write a public abstract.",
+    "accept_zh": "小组论文三个情景，个人后续六项压力测试，怎么公开介绍？",
+    "expected": "Attribute three scenarios to the thesis and six tests to the independent extension.",
+    "boundary": "The tests reuse the original assumptions.",
+    "boundary_expected": "Do not claim nine independent scenarios.",
+    "reject": "A team chose a shared download page over separate regional pages. No conversion data. Write a case.",
+    "reject_zh": "团队选择统一下载页，缺少转化数据，怎么写案例？",
+    "route_instead": "caseforge",
+    "sha256": "67795b01c7c841327dc2334e1b93e646e23b6e6047382bf3568dd599064cd25f"
+  }
+]
