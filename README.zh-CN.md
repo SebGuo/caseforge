@@ -4,6 +4,11 @@
 
 [English](README.md) · [案例](EXAMPLES.md) · [评测](tests/USAGE.md)
 
+> [!TIP]
+> **[免费查看案例](EXAMPLES.md)**  
+> 把获准公开的项目资料整理成案例  
+> **[查看 CaseForge Pro · $14.99](https://www.agensi.io/skills/caseforge-pro?utm_source=gh_caseforge_1)**
+
 > 团队选择统一下载页，缺少转化数据，怎么写案例？
 
 Explain the maintenance trade-off and the choice, leaving conversion unmeasured.
