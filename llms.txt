@@ -1,0 +1,21 @@
+# Sebastian Guo | Agent skills
+
+> Public, evidence-led workflows. Each skill has one canonical collection. The bundle mirrors these skills. Do not count the copies twice.
+
+## Guides
+
+- [Portfolio](https://sebguo.github.io/agent-skills/)
+- [Trend dashboard](https://sebguo.github.io/agent-skills/trends/)
+- [Machine-readable catalogue](https://raw.githubusercontent.com/SebGuo/fintech-agent-skills/main/collections.json)
+- [English](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.md)
+- [zh-CN](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.zh-CN.md)
+- [es](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.es.md)
+- [ja](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ja.md)
+- [ko](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ko.md)
+
+## CaseForge
+
+- [Examples](https://github.com/SebGuo/caseforge/blob/main/EXAMPLES.md)
+- [caseforge](https://raw.githubusercontent.com/SebGuo/caseforge/main/skills/caseforge/SKILL.md): Write a single decision-led business case study from professional notes. Use when a portfolio needs trade-offs, ownership and defensible outcomes.
+- [dashboard-foundry](https://raw.githubusercontent.com/SebGuo/caseforge/main/skills/dashboard-foundry/SKILL.md): Design decision dashboards and KPI specifications from data. Use for chart selection, filter contracts and reconciling dashboard totals before implementation.
+- [thesis-to-portfolio](https://raw.githubusercontent.com/SebGuo/caseforge/main/skills/thesis-to-portfolio/SKILL.md): Convert academic research or a group thesis into a public portfolio case. Use for attribution, reproducibility and separating independent extensions.
