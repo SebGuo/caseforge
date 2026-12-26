@@ -25,3 +25,8 @@ Use 10/100 or 10% when regions are disjoint, with summed counts visible.
 Attribute three scenarios to the thesis and six tests to the independent extension.
 
 **Change one condition** — The tests reuse the original assumptions. Do not claim nine independent scenarios.
+
+> [!TIP]
+> **Need to repeat this with your own data?**  
+> Turn approved project notes into a case study  
+> **[View CaseForge Pro · $14.99](https://www.agensi.io/skills/caseforge-pro?utm_source=gh_caseforge_example_end)**
