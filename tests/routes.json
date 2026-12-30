@@ -9,7 +9,7 @@
     "reject": "Two regions convert 1/2 and 9/98. Specify the total conversion tile.",
     "reject_zh": "两个区域转化分别为 1/2 和 9/98，总转化卡片是多少？",
     "route_instead": "dashboard-foundry",
-    "sha256": "1b3acad2685e0afa0cd23e342fd53ca88055ddebf8e273858564ea332d23f1f7"
+    "sha256": "5b57185b9170ee0a1341ceb360c3cc4e8cfa7de1d21d1ef4b083bd0f6c964dec"
   },
   {
     "skill": "dashboard-foundry",

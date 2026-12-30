@@ -38,3 +38,7 @@ Replace the slug with any linked name. Alternatively, copy its folder into `.age
 [Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)
 
 I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
+
+## License for the free skill
+
+The [free caseforge instructions](skills/caseforge/SKILL.md) are available under the [Mozilla Public License 2.0](skills/caseforge/LICENSE). This grant applies only to that file. It does not cover the Pro product, other skills, or earlier versions without the notice.

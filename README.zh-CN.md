@@ -36,3 +36,7 @@ npx skills add SebGuo/caseforge --skill caseforge
 [Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)
 
 我销售这些工具，通过推广链接完成符合条件的购买时，我可能获得佣金。
+
+## 免费版许可
+
+[免费版 caseforge 说明文件](skills/caseforge/SKILL.md) 采用 [Mozilla Public License 2.0](skills/caseforge/LICENSE)。本次授权仅适用于该文件，不包括 Pro 产品、其他技能及未附许可声明的历史版本。
